@@ -48,6 +48,7 @@ export default defineConfig({
       workbox: {
         // ADD THIS LINE: Increase the cache limit to 15 MB (15 * 1024 * 1024)
         maximumFileSizeToCacheInBytes: 15728640,
+        navigateFallbackDenylist: [/^\/compare/, /^\/privacy/, /^\/tutorial/],
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.pathname.startsWith('/'),

@@ -181,6 +181,18 @@ export default function LandingPage() {
                 </div>
             </section>
 
+            {/* FOOTER */}
+            <footer className="border-t border-slate-200 bg-slate-50 py-10 px-6">
+                <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 font-medium">
+                    <span>&copy; 2026 Godspeed Grader. All rights reserved.</span>
+                    <div className="flex flex-wrap items-center justify-center gap-6">
+                        <a href="/compare/zipgrade" className="hover:text-violet-600 transition-colors">Godspeed Grader vs ZipGrade</a>
+                        <a href="/tutorial" className="hover:text-violet-600 transition-colors">Video Tutorial</a>
+                        <a href="/privacy" className="hover:text-violet-600 transition-colors">Privacy Policy</a>
+                    </div>
+                </div>
+            </footer>
+
             {/* TERMS MODAL */}
             {isTermsModalOpen && (
                 <div className="fixed inset-0 z-[110] flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-md animate-in fade-in">
